@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Terminal</title>
+  <style>
+    body {
+      background-color: #0b0f0c;
+      color: #00ff7f;
+      font-family: 'Courier New', monospace;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .terminal {
+      background-color: #111;
+      border: 2px solid #00ff7f;
+      padding: 20px;
+      border-radius: 8px;
+      width: 80%;
+      max-width: 600px;
+      box-shadow: 0 0 20px #00ff7f55;
+    }
+    .line {
+      margin: 5px 0;
+      animation: fadeIn 1s ease forwards;
+      opacity: 0;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .cursor {
+      display: inline-block;
+      width: 8px;
+      height: 16px;
+      background: #00ff7f;
+      animation: blink 1s infinite;
+    }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="terminal">
+    <div class="line">> initializing portfolio...</div>
+    <div class="line">> loading <strong style="color:#00ffaa;">developer mode</strong>...</div>
+    <div class="line">> status: <span style="color:#00ffaa;">online ✅</span></div>
+    <div class="line">> welcome to <strong>your coding terminal</strong> 💻</div>
+    <div class="line">> working in silence...</div>
+    <div class="line"><span class="cursor"></span></div>
+  </div>
+</body>
+</html>
